@@ -1,0 +1,25 @@
+<div class="grid grid-cols-1 gap-4 sm:grid-cols-2 md:gap-6">
+  <!-- Contacted Customers Count -->
+  <div class="rounded-2xl border border-gray-200 bg-white p-5 dark:border-gray-800 dark:bg-white/[0.03] md:p-6">
+    <div class="flex items-center justify-center w-12 h-12 bg-gray-100 rounded-xl dark:bg-gray-800" [innerHTML]="icons.contactedIcon | safeHtml"></div>
+    <div class="flex items-end justify-between mt-5">
+      <div>
+        <span class="text-sm text-gray-500 dark:text-gray-400">Contacted Customers</span>
+        <h4 class="mt-2 font-bold text-gray-800 text-title-sm dark:text-white/90">{{ contactedCount }}</h4>
+      </div>
+      <a routerLink="/contacted-list" class="text-sm font-medium text-brand-500 hover:underline">View list</a>
+    </div>
+  </div>
+
+  <!-- Quotes Requested Customers Count -->
+  <div class="rounded-2xl border border-gray-200 bg-white p-5 dark:border-gray-800 dark:bg-white/[0.03] md:p-6">
+    <div class="flex items-center justify-center w-12 h-12 bg-gray-100 rounded-xl dark:bg-gray-800" [innerHTML]="icons.quotesIcon | safeHtml"></div>
+    <div class="flex items-end justify-between mt-5">
+      <div>
+        <span class="text-sm text-gray-500 dark:text-gray-400">Quotes Requested</span>
+        <h4 class="mt-2 font-bold text-gray-800 text-title-sm dark:text-white/90">{{ quotesRequestedCount }}</h4>
+      </div>
+      <a routerLink="/quotes-request" class="text-sm font-medium text-brand-500 hover:underline">View list</a>
+    </div>
+  </div>
+</div>
